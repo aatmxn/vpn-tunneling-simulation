@@ -20,7 +20,7 @@ from tkinter import ttk, scrolledtext, messagebox
 
 from utils import make_packet, parse_packet, make_fernet_from_password, fernet_from_base64
 
-SERVER_HOST = "127.0.0.1"
+SERVER_HOST = "172.20.130.181"
 SERVER_PORT = 9000
 DEFAULT_SALT = bytes.fromhex("00112233445566778899aabbccddeeff")
 
